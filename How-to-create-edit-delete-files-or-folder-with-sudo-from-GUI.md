@@ -5,5 +5,3 @@ In the configuration setting panel you can set the parameters for use sudo (ask 
 ![Sudo settings](https://github.com/devlinx9/muonssh-screenshots/blob/master/file-browser/9.png)
 
 You can also edit files which has write permission for root user only ( like any configuration files in /etc ) with this feature.
-
-![Delete with sudo](https://github.com/devlinx9/muonssh-screenshots/blob/master/file-browser/8.png)
